@@ -1,6 +1,6 @@
 <h1 align="center"><font face="Arial">👋 Hi, I'm Ankleshwar Vishwakarma </font></h1>
-<h3 align="center"><font face="Arial"> A cybersecurity enthusiast exploring ethical hacking, network analysis, vulnerability assessment, and web security.</font></h3>
-<h3 align="center"><font face="Arial">Aspiring SOC Analyst | Blue Teaming | SIEM • Log Analysis • Threat Detection </font></h3>
+<h3 align="center"><font face="Arial"> A Networking and cybersecurity enthusiast exploring ethical hacking, network analysis, vulnerability assessment, and web security.</font></h3>
+<h3 align="center"><font face="Arial">Network Engineer | NOC Analyst | SOC Analyst | Linux • TCP/IP• Log Analysis • Threat Detection </font></h3>
 📍 Pune, India<br>
 
 ## 🌐 Socials:
@@ -8,8 +8,7 @@
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?logo=tryhackme&logoColor=white)](https://tryhackme.com/p/ankleshwar16) 
 
 
-## Resume:
-[![Download](https://img.shields.io/badge/Download-777BB4?logo=Download&logoColor=white)](https://github.com/Anks-sec/Anks-sec/blob/main/Cyber_1_resume%20(2).pdf) 
+
 
 
 ## Skills:

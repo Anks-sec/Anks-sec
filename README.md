@@ -1,6 +1,6 @@
 <h1 align="center"><font face="Arial">👋 Hi, I'm Ankleshwar Vishwakarma </font></h1>
-<h3 align="center"><font face="Arial"> A Networking and cybersecurity enthusiast exploring ethical hacking, network analysis, vulnerability assessment, and web security.</font></h3>
-<h3 align="center"><font face="Arial">Network Engineer | NOC Analyst | SOC Analyst | Linux • TCP/IP• Log Analysis • Threat Detection </font></h3>
+<h3 align="center"><font face="Arial"> AI am an aspiring Salesforce Administrator with a strong interest in CRM technologies, business process automation, and Salesforce platform management.</font></h3>
+<h3 align="center"><font face="Arial">Aspiring Salesforce Administrator | CRM | Flow Automation | Data Modelling | Salesforce Analytics | AgentForce | QA | Salesforce Freelancer | Trailhead | Eager to build career in Salesforce</font></h3>
 📍 Pune, India<br>
 
 ## 🌐 Socials:
@@ -13,31 +13,16 @@
 
 ## Skills:
 
-### Network
-<div>
-    <img src="https://img.shields.io/badge/-TCP/IP-1679A7?.svg?logo=TCP/IP&logoColor=white" />
-    <img src="https://img.shields.io/badge/-DNS-EF3B2D?.svg?logo=DNS&logoColor=white" />
-    <img src="https://img.shields.io/badge/-HTTP-777BB4?.svg?logo=HTTP&logoColor=white" />
-</div>
-
-### OS
-<div>
-    <img src="https://img.shields.io/badge/-Linux-00A4EF?.svg?logo=Linux&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Windows-4B275F?.svg?logo=Windows&logoColor=white" />
-</div>
-
-### Tools
-<div>
-    <img src="https://img.shields.io/badge/-NMAP-0078D4?.svg?logo=NMAP&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Wireshark-000000?.svg?logo=Wireshark&logoColor=white" />
-    <img src="https://img.shields.io/badge/-BurpSuite-005571?.svg?logo=BurpSuite&logoColor=white" />
-</div>
-
-### Programming 
-<div>
-    <img src="https://img.shields.io/badge/-Pyhton-0078D4?.svg?logo=Python&logoColor=White" />
-</div>
-
+Salesforce Administration-
+Standard & Custom Object,
+Data Modelling & Relationships,
+Page Layouts, Record Types & Lightning App Builders,
+Data Management (Data Loader, Import Wizard),
+Security & Access Management (Profile, Permission Sets, Sharing Rules),
+Flow Builder (Record-Triggered, Screen, Scheduled, Autolaunched,
+Agentforce : Agent Builder, Topics & Actions configuration, Prompt Builder (Field Generation, Sales Emails,
+Flex templates)
+Tools : Trailhead
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=Anks-sec&theme=blue_navy&hide_border=true&include_all_commits=false&count_private=false)<br/>
